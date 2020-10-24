@@ -46,10 +46,10 @@ Once the virtual machine finishes booting, you will be logged in automatically a
 
 
 ### Step 4 - Compiling Firmware Images
-You can now go to compiling images for your µWARP appliance. The easy to use script is the recommended way to start compiling images for your appliance. Details are found [here](https://github.com/pikatechnologies/openuwarp/wiki/Compiling-Firmware-Images#user-script).
+You can now go to compiling images for your µWARP appliance. The easy to use script is the recommended way to start compiling images for your appliance. Details are found [here](https://github.com/robert-nelson/openuwarp/wiki/Compiling-Firmware-Images#user-script).
 
 # Using Provided ISO
-PIKA has also provided a _preload_ ISO file that can be retrieved [here](http://outgoingftp.pikatech.com/open_uwarp/OpenSUSE_13.1_Open__uWARP_development.i686-1.0.1.preload.iso). The difference between this and a regular Linux install ISO file is that it will not ask any questions during the install except for confirmation of formatting the disk of the machine it is running on. You can use this ISO to install to the hard drive of a spare computer or using any Virtual Machine tool of your choice. An example of installing this ISO into a VM can be found in [Appendix A](https://github.com/pikatechnologies/openuwarp/wiki/%C2%B5WARP-Development-Environment#appendix-a-using-iso-to-create-vm) below.
+PIKA has also provided a _preload_ ISO file that can be retrieved [here](http://outgoingftp.pikatech.com/open_uwarp/OpenSUSE_13.1_Open__uWARP_development.i686-1.0.1.preload.iso). The difference between this and a regular Linux install ISO file is that it will not ask any questions during the install except for confirmation of formatting the disk of the machine it is running on. You can use this ISO to install to the hard drive of a spare computer or using any Virtual Machine tool of your choice. An example of installing this ISO into a VM can be found in [Appendix A](https://github.com/robert-nelson/openuwarp/wiki/%C2%B5WARP-Development-Environment#appendix-a-using-iso-to-create-vm) below.
 
 It is also possible to burn the ISO file to a DVD for installing on a computer. **WARNING:** If you plan on using this ISO file to install on a computer, be aware that it does not give you the option to select partition you want to install on, it will format your entire hard disk. It is recommended to use this ISO for install on a computer only if you can wipe the entire hard drive.
 
@@ -69,12 +69,12 @@ Details for setting up the build environment on additional Linux operating syste
 ## Step 2 - Download Source
 To Download the source code for the µWARP appliance, do the following on the command line:
 ```
-git clone https://github.com/pikatechnologies/openuwarp.git
+git clone https://github.com/robert-nelson/openuwarp.git
 cd openuwarp/
 ```
 
 ## Step 3 - Compiling Firmware Images
-You can now go to compiling images for your µWARP appliance. The easy to use script is the recommended method to compile your first images for the appliance. Details are found [here](https://github.com/pikatechnologies/openuwarp/wiki/Compiling-Firmware-Images#user-script). If you wish to go straight to using the OpenWRT toolkit, then please read [here](https://github.com/pikatechnologies/openuwarp/wiki/Compiling-Firmware-Images#openwrt-buildroot).
+You can now go to compiling images for your µWARP appliance. The easy to use script is the recommended method to compile your first images for the appliance. Details are found [here](https://github.com/robert-nelson/openuwarp/wiki/Compiling-Firmware-Images#user-script). If you wish to go straight to using the OpenWRT toolkit, then please read [here](https://github.com/robert-nelson/openuwarp/wiki/Compiling-Firmware-Images#openwrt-buildroot).
 
 # Appendix A: Using ISO to Create VM
 For whichever VM tool you use to create a VM from the PIKA supplied ISO, we recommend the following minimum settings for your VM:
